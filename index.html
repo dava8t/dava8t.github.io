@@ -57,35 +57,35 @@
                 <!--email-->
                 <div>
                     <label for="email">Email:  </label>
-                    <input id="email" type="email" name="email" multiple required>
+                    <input id="email" type="email" name="email" required>
                 </div>
                 <!--telefono-->
                 <div>
                     <label for="telefono">Numero Telefonico:</label>
-                    <input id="telefono" type="tel" name="telefono" required>
+                    <input id="telefono" type="tel" name="telefono">
                 </div>
                 <!--dia de nacimiento-->
                 <div>
                     <label for="fecha">Dia de nacimiento:</label>
-                    <input id="fecha" type="date" name="fecha" min="1926-01-01" max="2015-01-01" required>
+                    <input id="fecha" type="date" name="fecha" min="1926-01-01" max="2015-01-01">
                 </div>
                 <!--color-->
                 <div>
                 <label for="color">Escoge un color</label>
-                <input type="color" name="color" id="color" required>
+                <input type="color" name="color" id="color">
                 </div>
                 <!--numero-->
                 <div>
                     <label for="numero">Califica esta pagina del 1 al 10</label>
-                    <input id="numero" type="number" name="numero" min="1" max="10" step="0.01" required>
+                    <input id="numero" type="number" name="numero" min="1" max="10" step="0.01">
                 </div>
                 <!--Genero-->
                 <div>
                    <fieldset>
                     <legend>Genero:</legend>
-                    <input type="radio" name="genero" id="masculino" value="Masculino" required>
+                    <input type="radio" name="genero" id="masculino" value="Masculino">
                     <label for="masculino">Masculino</label>
-                    <input type="radio" name="genero" id="femenino" value="Femenino" required>
+                    <input type="radio" name="genero" id="femenino" value="Femenino">
                     <label for="femenino">Femenino</label>
                    </fieldset>
                 </div>
@@ -93,31 +93,44 @@
                 <div>
                     <fieldset>
                         <legend>Intereses</legend>
-                        <input type="checkbox" name="intereses" id="programacion" value="Programacion" required>
+                        <input type="checkbox" name="intereses" id="programacion" value="Programacion">
                         <label for="programacion">Programacion</label>
-                        <input type="checkbox" name="intereses" id="Artes" value="Artes" required>
+                        <input type="checkbox" name="intereses" id="Artes" value="Artes">
                         <label for="Artes">Artes</label>
-                        <input type="checkbox" name="intereses" id="Deportes" value="Deportes" required>
+                        <input type="checkbox" name="intereses" id="Deportes" value="Deportes">
                         <label for="Deportes">Deportes</label>
-                        <input type="checkbox" name="intereses" id="Musica" value="Musica" required>
+                        <input type="checkbox" name="intereses" id="Musica" value="Musica">
                         <label for="Musica">Musica</label>
-                        <input type="checkbox" name="intereses" id="Videojuegos" value="Videojuegos" required>
+                        <input type="checkbox" name="intereses" id="Videojuegos" value="Videojuegos">
                         <label for="Videojuegos">Videojuegos</label>
-                        <input type="checkbox" name="intereses" id="Lectura" value="Lectura" required>
+                        <input type="checkbox" name="intereses" id="Lectura" value="Lectura">
                         <label for="Lectura">Lectura</label>
-                        <input type="checkbox" name="intereses" id="Politica" value="Politica" required>
+                        <input type="checkbox" name="intereses" id="Politica" value="Politica">
                         <label for="Politica">Politica</label>
-                        <input type="text" name="intereses" id="otro" value="Otro" required>
                         <label for="otro">Otro:</label>
+                        <input type="text" name="intereses" id="otro" value="Otro">
                     </fieldset>
                 </div>
                 <!--pais-->
                 <div>
                     <label for="pais">Pais:</label>
+                    <select name="pais" id="pais">
+                        <option value="colombia">Colombia</option>
+                        <option value="Peru">Peru</option>
+                        <option value="Canada">Canada</option>
+                        <option value="Mexico">Mexico</option>
+                        <option value="Argentina">Argentina</option>
+                        <option value="Chile">Chile</option>
+                        <option value="Brasil">Brasil</option>
+                        <option value="Venezuela">Venezuela</option>
+                        <option value="Ecuador">Ecuador</option>
+                        <option value="Bolivia">Bolivia</option>
+                    </select>
+                </div>                  
                 <!--mensaje-->
                 <div>
-                    <label for="mensaje">Mensaje:<small>(puedes cambiar el tamaño del recuadro)</small></label>
-                    <textarea id="mensaje" cols="20" rows="1" name="mensaje" required></textarea>
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" cols="20" rows="1" name="mensaje">puedes cambiar el tamaño del recuadro</textarea>
                 </div>
                 <!--pagina web-->
                 <div>
